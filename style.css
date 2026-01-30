@@ -1,0 +1,46 @@
+header {
+padding: 30px;
+background-color: #70b2f1;
+text-align: center;
+color: #8b5151;
+}
+nav {
+background-color: #dde2edc9;
+padding: 5px;
+}
+nav li {
+    display: inline;
+list-style-type: none;
+margin-right: 20px;
+}
+.konten {
+width: 100%;
+height: 450px;
+margin: auto;
+padding: 0;
+font-family: 'Courier New', Courier, monospace;
+}
+.konten1 {
+text-align: center;
+float: left;
+width: 20%;
+height: 3200px;
+padding: 0;
+background-color: rgb(243, 243, 243);
+color:#f07432
+}
+.konten2 {
+text-align: center;
+float: right;
+width: 80%;
+height: 3200px;
+padding: 0;
+background-color: rgb(165, 213, 252);
+color:#f07432
+}
+footer {
+padding: 30px;
+background-color: #f34c4c;
+text-align: center;
+color: rgb(252, 252, 252);
+}
